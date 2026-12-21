@@ -1,0 +1,24 @@
+# workflow
+# should have name
+name: hello
+
+# on tells when the workflow should run
+on:
+  workflow_dispatch: 
+
+# jobs tells what the workflow should do, there can be one or more than one jobs, hense we write jobs
+jobs:
+  # 1st job
+  say-hello:
+    # create a Ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    # that ephermakl container will have steps to execute, hence name those steps  and use run: run has the command 
+    steps:
+      - name: say hello to chatgpt
+        run: echo "hello bhai"
+
+# steps
+# should be inside the jobs
+
+# Actions
+# should be inside the steps
