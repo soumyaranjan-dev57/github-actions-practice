@@ -1,5 +1,6 @@
 # this code is from flask app.
 # flask app
+# install pyhton
 
 from flask import Flask, render_template
 
